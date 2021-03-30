@@ -1,0 +1,1 @@
+Multi-tenant Windows Virtual Desktop (WVD) deployment, management, and optimization platform for Managed Service Providers (MSPs). 
